@@ -34,13 +34,8 @@ ${issueNumber}-${workName1}-${workName2}
 
 ### Git Sprint1
 
-```mermaid
-flowchart LR
+![mermaid-diagram-2022-07-04-150513](https://user-images.githubusercontent.com/45529007/177091505-66ea82c1-0f4d-43f0-a6bf-f4b588785c70.png)
 
-main --> develop
-develop --> work-branch
-work-branch -->|PR| develop
-```
 
 ## 作業完了後
 
