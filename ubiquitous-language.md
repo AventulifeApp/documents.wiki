@@ -22,7 +22,7 @@
 | 観光ルート | SightseeingRoute | - |
 | 観光スポット | SightseeingSpot | - |
 | 観光スポットカテゴリ | SightseeingSpotCategory | - |
-| 管理者権限ユーザー | Administrator | - |
+| 管理者権限ユーザー | Administrator | 「運営者」と間違えないように！ |
 | 店舗権限ユーザー | StoreUser | - |
 | アプリユーザー | User | - |
 | アプリゲストユーザー | GuestUser | - |
