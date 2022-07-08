@@ -36,6 +36,7 @@
 | 取得 | Fetch | 英訳は「Get」を使わないように！ |
 | 削除 | Delete | - |
 | 更新 | Update | - |
+| 選択 | Select | 英訳は「Choice」を使わない様に！ |
 
 ### 画面
 
