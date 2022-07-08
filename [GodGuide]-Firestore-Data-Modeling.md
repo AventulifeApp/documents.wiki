@@ -9,8 +9,8 @@
 | RentalCyclePlace | レンタサイクル置場 | `/rentalCyclePlaces/${rentalCyclePlaceId}` |
 | SightseeingRoute | 観光ルート | `/sightseeingRoutes/${sightseeingRouteId}` |
 | SightseeingSpot | 観光スポット | `/sightseeingRoutes/${sightseeingRouteId}/sightseeingSpots/${sightseeingSpotId}` |
-| AdminUserAuth | 管理画面ユーザー権限 | `/adminUserAuths/${adminUserAuthId}` |
-| User | アプリ利用ユーザー | `/users/${userId}` |
+| userRole | ユーザー権限 | `/userRoles/${uid}` |
+| AppUser | アプリ利用ユーザー | `/appUsers/${appUserId}` |
 | SightseeingRouteUsingOfHistory | 観光ルート利用履歴 | `/users/${userId}/sightseeingRouteUsingOfHistories/sightseeingRouteUsingOfHistoryId` |
 | SightseeingRouteUsingOfHistoryDetail | 観光ルート利用履歴詳細 | `/users/${userId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}/details/${detailId}` |
 
@@ -28,9 +28,13 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| companyId | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | 自動発行させるドキュメントID |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | name | string | 吉野家 | - |
 | phone | string | 08011112222 | - |
+| createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
+| updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 Store
 
@@ -46,7 +50,8 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| storeId | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | 自動発行させるドキュメントID |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | companyId | string | ${companyId} | - |
 | name | string | 西日暮里店 | - |
 | companyName | string | 吉野家 | - |
@@ -55,6 +60,7 @@
 | latitude | double | 緯度 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 RentalCyclePlace
 
@@ -70,7 +76,8 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| rentalCyclePlaceId | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | 自動発行させるドキュメントID |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | storeId | string | `${storeId}` | - |
 | companyId | string | ${companyId} | - |
 | name | string | 正面口 | - |
@@ -81,6 +88,7 @@
 | latitude | double | 緯度 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 SightseeingRoute
 
@@ -96,7 +104,8 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| sightseeingRouteId | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | 自動発行させるドキュメントID |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | rentalCyclePlaceId | string | `${rentalCyclePlaceId}` | - |
 | name | string | ワクワク歴史巡りコース | - |
 | description | string | 歴史スポットを1時間で探索できるコースです。最後は美味しいご飯が食べることが出来ます。 | - |
@@ -107,6 +116,7 @@
 | activeLevelId | ActiveLevel | 1 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 #### SubCollection
 
@@ -128,7 +138,8 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| sightseeingSpotId | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | `DocumentId` | 自動発行させるドキュメントID |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | sightseeingRouteId | string | `${sightseeingRouteId}` | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
@@ -139,25 +150,29 @@
 | photo | Photo,nullable | ※2 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 AdminUserAuth
 
-管理画面ユーザーの権限情報
+ユーザーの権限情報
 
 #### Document path
 
 ```
-/adminUserAuths/${adminUserAuthId}
+/userRoles/${uid}
 ```
 
 #### Data field
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | mailAddress | string | `sample@gmail.com` | - |
 | adminAuthId | number | 1 | - |
+| firstLogin | boolean | false | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 User
 
@@ -166,19 +181,20 @@
 #### Document path
 
 ```
-/users/${userId}
+/appUsers/${appUserId}
 ```
 
 #### Data field
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| userId | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | `DocumentId` | Authenticationで発行したUID |
 | languageId | number | 1 | - |
 | userTypeId | number | 1 | - |
 | myFavoriteSpotCategoryIds | array | [1,3] | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 SightseeingRouteUsingOfHistory
 
@@ -187,20 +203,21 @@
 #### Document path
 
 ```
-/users/${userId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}
+/appUsers/${appUserId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}
 ```
 
 #### Data field
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| sightseeingRouteUsingOfHistoryId | `DocumentId` | 自動発行させるドキュメントID | - |
-| userId | string | ${userId} | - |
+| id | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 自動発行させるドキュメントID | - |
+| appUserId | string | ${appUserId} | - |
 | sightseeingRouteId | string | ${sightseeingRouteId} | - |
 | reachedSightseeingSpotNumber | number | 2 | 観光スポット1未到達はnull,完走した場合は99 |
 | guiding | boolean | true | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 SightseeingRouteUsingOfHistoryDetail
 
@@ -209,20 +226,20 @@
 #### Document path
 
 ```
-/users/${userId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}/details/${detailId}
+/appUsers/${appUserId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}/details/${detailId}
 ```
 
 #### Data field
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| detailId | `DocumentId` | 自動発行させるドキュメントID | - |
+| id | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 自動発行させるドキュメントID | - |
 | sightseeingRouteUsingOfHistoryId | string | ${sightseeingRouteUsingOfHistoryId} | - |
-| userId | string | ${userId} | - |
+| appUserId | string | ${appUserId} | - |
 | sightseeingRouteId | string | ${sightseeingRouteId} | - |
 | longitude | double | 35.6778614 | - |
 | latitude | double | 139.7703167 | - |
 | last | boolean | true | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
-
+| deletedAt | timestamp,nullable | null | - |
