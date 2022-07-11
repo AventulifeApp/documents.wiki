@@ -32,7 +32,7 @@ ${issueNumber}-${workName1}-${workName2}
 
 単語、単語の間はケバブケースで命名することとする
 
-### GodGuide
+### Nexpot
  Sprint1
 
 ![mermaid-diagram-2022-07-04-150513](https://user-images.githubusercontent.com/45529007/177091505-66ea82c1-0f4d-43f0-a6bf-f4b588785c70.png)
