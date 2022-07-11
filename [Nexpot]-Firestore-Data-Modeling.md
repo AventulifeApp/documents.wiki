@@ -1,4 +1,4 @@
-# GodGuide Firestore Data Modeling
+# Nexpot Firestore Data Modeling
 
 ## 🗂 Docs
 
