@@ -55,7 +55,12 @@
 | companyId | string | ${companyId} | - |
 | name | string | 西日暮里店 | - |
 | companyName | string | 吉野家 | - |
-| address | Map | ※1 | - |
+| address | string |　`${postCode} ${prefecture} ${municipality} ${block} ${buildingName}` | - |
+| postCode | string | 211-0015 | - |
+| prefecture | string | 神奈川県 | - |
+| municipality | string | 横浜市中原区木月 | - |
+| block | string | 3-35-19 | - |
+| buildingName | string | ROOK 303 | - |
 | longitude | double | 経度 | - |
 | latitude | double | 緯度 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
