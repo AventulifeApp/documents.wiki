@@ -152,7 +152,7 @@
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
 
-### 📒 AdminUserAuth
+### 📒 userRole
 
 ユーザーの権限情報
 
@@ -169,6 +169,7 @@
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | mailAddress | string | `sample@gmail.com` | - |
 | adminAuthId | number | 1 | - |
+| storeId | number | 1 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
