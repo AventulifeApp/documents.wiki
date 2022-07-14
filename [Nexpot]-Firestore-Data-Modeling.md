@@ -61,8 +61,9 @@
 | municipality | string | 横浜市中原区木月 | - |
 | block | string | 3-35-19 | - |
 | buildingName | string | ROOK 303 | - |
-| longitude | double | 経度 | - |
-| latitude | double | 緯度 | - |
+| geohash | geopoint | xn76fgpp | - |
+| longitude | double | 35.65803 | - |
+| latitude | double | 139.701636 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
