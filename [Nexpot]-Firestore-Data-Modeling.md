@@ -154,7 +154,7 @@
 | avelageStayingTime | number | 10 | 分単位での保存 |
 | openingHour | OpeningHour,nullable | ※1 | - |
 | photo | Photo,nullable | ※2 | - |
-| categoryId | string | 1 | - |
+| categoryId | array | [1] | 将来的に複数持つ可能性が存在するためにArray |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
