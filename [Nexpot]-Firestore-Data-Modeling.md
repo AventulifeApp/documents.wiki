@@ -13,6 +13,7 @@
 | AppUser | アプリ利用ユーザー | `/appUsers/${appUserId}` |
 | SightseeingRouteUsingOfHistory | 観光ルート利用履歴 | `/users/${userId}/sightseeingRouteUsingOfHistories/sightseeingRouteUsingOfHistoryId` |
 | SightseeingRouteUsingOfHistoryDetail | 観光ルート利用履歴詳細 | `/users/${userId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}/details/${detailId}` |
+| LatestAppVersion | アプリ最新バージョン | `/latestAppVersion/v1` |
 
 ### 📒 Company
 
@@ -240,7 +241,7 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| id | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 自動発行させるドキュメントID | - |
+| id | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 自動発行させるドキュメントID |
 | sightseeingRouteUsingOfHistoryId | string | ${sightseeingRouteUsingOfHistoryId} | - |
 | appUserId | string | ${appUserId} | - |
 | sightseeingRouteId | string | ${sightseeingRouteId} | - |
@@ -250,3 +251,22 @@
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
+
+### 📒 LatestAppVersion
+
+アプリ最新バージョンの情報
+
+#### Document path
+
+```
+/latestAppVersion/v1
+```
+
+#### Data field
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| Android | string | 1.0.1 | - |
+| iOS | string | 1.0.1 | - |
+| forced | boolean | true | - |
+
