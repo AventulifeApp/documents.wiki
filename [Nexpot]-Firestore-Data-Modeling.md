@@ -175,8 +175,7 @@
 | sightseeingRouteId | string | `${sightseeingRouteId}` | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
-| longitude | double | 35.6778614 | - |
-| latitude | double | 139.7703167 | - |
+| position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
 | openingHour | OpeningHour,nullable | ※1 | - |
 | photo | Photo,nullable | ※2 | - |
@@ -184,6 +183,13 @@
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
+
+※1
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| geohash | string | ttnfv2u | - |
+| geopoint | geopoint | [35.65803°N, 139.701636°E] | - |
 
 ### 📒 userRole
 
