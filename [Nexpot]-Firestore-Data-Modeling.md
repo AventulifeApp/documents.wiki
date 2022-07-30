@@ -128,9 +128,13 @@
 | name | string | ワクワク歴史巡りコース | - |
 | description | string | 歴史スポットを1時間で探索できるコースです。最後は美味しいご飯が食べることが出来ます。 | - |
 | targetUser | TargetUser | ※1 | - |
+|　　rentalCyclePlaceToSpot1Time | number | 20 | 分単位の保存 |
 | spot1To2Time | number | 40 | 分単位の保存 |
-| spot2To3Time | number | 80 | 分単位の保存 |
-| totalTime | number | 150 | 分単位の保存、Spot2 or 3 → レンタサイクル置場迄も含める |
+| spot2To3Time | number,nullable | 80 | 分単位の保存 |
+| spot3To4Time | number,nullable | 80 | 分単位の保存 |
+| spot4To5Time | number,nullable | 80 | 分単位の保存 |
+| finalSpotToRentalCyclePlaceTime | number| 300 | 分単位の保存 |
+| totalTime | number | 300 | 分単位の保存 |
 | activeLevelId | ActiveLevel | 1 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
