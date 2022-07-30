@@ -96,11 +96,17 @@
 | companyName | string | 吉野家 | - |
 | storeName | string | 西日暮里店 |  |
 | sightseeingRouteLimit | number | 5 | - |
-| longitude | double | 経度 | - |
-| latitude | double | 緯度 | - |
+| position | map | ※1 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
+
+※1
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| geohash | string | ttnfv2u | - |
+| geopoint | geopoint | [35.65803°N, 139.701636°E] | - |
 
 ### 📒 SightseeingRoute
 
