@@ -63,8 +63,6 @@
 | block | string | 3-35-19 | - |
 | buildingName | string | ROOK 303 | - |
 | position | map | ※1 | - |
-| longitude | double | 35.65803 | - |
-| latitude | double | 139.701636 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
