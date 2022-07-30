@@ -136,6 +136,16 @@
 | finalSpotToRentalCyclePlaceTime | number| 300 | 分単位の保存 |
 | totalTime | number | 300 | 分単位の保存 |
 | activeLevelId | ActiveLevel | 1 | - |
+| spot1Name | string | 平等院鳳凰堂 | - |
+| spot1CategoryId | array | [1] | - |
+| spot2Name | string | 日光東照宮 | - |
+| spot2CategoryId | array | [3] | - |
+| spot3Name | string,nullable | 関ヶ原跡地 | - |
+| spot3CategoryId | array,nullabke | [2] | - |
+| spot4Name | string,nullable | 小田原城 | - |
+| spot4CategoryId | array,nullabke | [2] | - |
+| spot5Name | string,nullable | 伊達政宗グッズ販売所 | - |
+| spot5CategoryId | array,nullabke | [1] | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
