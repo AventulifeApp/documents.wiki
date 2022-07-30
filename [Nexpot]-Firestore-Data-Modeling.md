@@ -62,12 +62,19 @@
 | municipality | string | 横浜市中原区木月 | - |
 | block | string | 3-35-19 | - |
 | buildingName | string | ROOK 303 | - |
-| geohash | geopoint | xn76fgpp | - |
+| position | map | ※1 | - |
 | longitude | double | 35.65803 | - |
 | latitude | double | 139.701636 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
+
+※1
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| geohash | string | ttnfv2u | - |
+| geopoint | geopoint | [35.65803°N, 139.701636°E] | - |
 
 ### 📒 RentalCyclePlace
 
