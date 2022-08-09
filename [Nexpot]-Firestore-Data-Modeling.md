@@ -173,6 +173,7 @@
 | id | string | `DocumentId` | 自動発行させるドキュメントID |
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | sightseeingRouteId | string | `${sightseeingRouteId}` | - |
+| orderNumber | int | 1 | - |
 | gmpPlaceId | string | `ChIJUdWeFBmMGGARJkazm0BpQSU ` | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
