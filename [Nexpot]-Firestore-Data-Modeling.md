@@ -146,6 +146,7 @@
 | spot4CategoryId | array,nullabke | [2] | - |
 | spot5Name | string,nullable | 伊達政宗グッズ販売所 | - |
 | spot5CategoryId | array,nullabke | [1] | - |
+| maxSightseeingSpotNumber | int | 5 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
@@ -170,17 +171,15 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| id | string | `DocumentId` | 自動発行させるドキュメントID |
+| id | string | `1` | 観光ルートからみた観光地の順序 |
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | sightseeingRouteId | string | `${sightseeingRouteId}` | - |
-| orderNumber | int | 1 | - |
-| gmpPlaceId | string | `ChIJUdWeFBmMGGARJkazm0BpQSU ` | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
-| openingHour | OpeningHour,nullable | ※1 | - |
-| photo | Photo,nullable | ※2 | - |
+| openingHour | Map,nullable | ※1 | - |
+| photo | string,nullable | ※2 | - |
 | categoryId | array | [1] | 将来的に複数持つ可能性が存在するためにArray |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
