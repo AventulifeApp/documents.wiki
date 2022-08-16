@@ -254,7 +254,8 @@
 | id | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 自動発行させるドキュメントID | - |
 | appUserId | string | ${appUserId} | - |
 | sightseeingRouteId | string | ${sightseeingRouteId} | - |
-| reachedSightseeingSpotNumber | number | 2 | 観光スポット1未到達はnull,完走した場合は99 |
+| nextPlaceId | string |  | - |
+| nextPlaceNumber | number | 2 | レンタサイクル置場の場合は99、完走した場合は100 |
 | guiding | boolean | true | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
