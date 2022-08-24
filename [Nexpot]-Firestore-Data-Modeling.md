@@ -199,14 +199,13 @@
 #### Document path
 
 ```
-/userRoles/${uid}
+/userRoles/${mailAddress}
 ```
 
 #### Data field
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | mailAddress | string | `sample@gmail.com` | - |
 | adminAuthId | number | 1 | - |
 | storeId | number | 1 | - |
