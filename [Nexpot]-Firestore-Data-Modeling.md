@@ -228,9 +228,8 @@
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
 | id | string | `DocumentId` | Authenticationで発行したUID |
-| languageId | number | 1 | - |
-| userTypeId | number | 1 | - |
-| myFavoriteSpotCategoryIds | array | [1,3] | - |
+| userTypeId | number,nullable | 1 | - |
+| myFavoriteSpotCategoryIds | array,nullable | [1,3] | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
