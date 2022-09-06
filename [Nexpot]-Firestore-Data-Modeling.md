@@ -7,6 +7,7 @@
 | Company | 契約会社 | `/companies/${companyId}` |
 | Store | 店舗 | `/stores/${storeId}` |
 | RentalCyclePlace | レンタサイクル置場 | `/rentalCyclePlaces/${rentalCyclePlaceId}` |
+| OriginalSightseeingSpot | オリジナル観光スポット | `/originalSightseeingSpot/${originalSightseeingSpotId}` |
 | SightseeingRoute | 観光ルート | `/sightseeingRoutes/${sightseeingRouteId}` |
 | SightseeingSpot | 観光スポット | `/sightseeingRoutes/${sightseeingRouteId}/sightseeingSpots/${sightseeingSpotId}` |
 | userRole | ユーザー権限 | `/userRoles/${mailAddress}` |
@@ -107,6 +108,34 @@
 | --- | --- | --- | --- |
 | geohash | string | ttnfv2u | - |
 | geopoint | geopoint | [35.65803°N, 139.701636°E] | - |
+
+### 📒 OriginalSightseeingSpot
+
+オリジナル観光スポットの情報
+
+#### Document path
+
+```
+/originalSightseeingSpot/${originalSightseeingSpotId}
+```
+
+#### Data field
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| id | string | `5lTrCLIHYehE9qExXMTSKeVSQG72` | 自動発行させるドキュメントID |
+| uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
+| name | string | 平等院鳳凰堂 | - |
+| description | string | 平安時代に戻れる気がします。 | - |
+| position | map | ※1 | - |
+| avelageStayingTime | number | 10 | 分単位での保存 |
+| openingHour | Map,nullable | ※1 | - |
+| photo | string,nullable | ※2 | - |
+| prefecture | string | 京都府 | 将来的に複数持つ可能性が存在するためにArray |
+| municipality | string | 京都市西京区 | 将来的に複数持つ可能性が存在するためにArray |
+| createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
+| updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
+| deletedAt | timestamp,nullable | null | - |
 
 ### 📒 SightseeingRoute
 
