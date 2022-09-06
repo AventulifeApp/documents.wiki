@@ -116,7 +116,7 @@
 #### Document path
 
 ```
-/originalSightseeingSpot/${originalSightseeingSpotId}
+/originalSightseeingSpots/${originalSightseeingSpotId}
 ```
 
 #### Data field
@@ -202,6 +202,7 @@
 | --- | --- | --- | --- |
 | id | string | `1` | 観光ルートからみた観光地の順序 |
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
+| originalSightseeingSpotId | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | オリジナル観光スポットID |
 | sightseeingRouteId | string | `${sightseeingRouteId}` | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
