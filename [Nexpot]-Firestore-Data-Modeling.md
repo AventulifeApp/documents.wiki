@@ -7,7 +7,7 @@
 | Company | 契約会社 | `/companies/${companyId}` |
 | Store | 店舗 | `/stores/${storeId}` |
 | RentalCyclePlace | レンタサイクル置場 | `/rentalCyclePlaces/${rentalCyclePlaceId}` |
-| OriginalSightseeingSpot | オリジナル観光スポット | `/originalSightseeingSpot/${originalSightseeingSpotId}` |
+| OriginalSightseeingSpot | オリジナル観光スポット | `/originalSightseeingSpots/${originalSightseeingSpotId}` |
 | SightseeingRoute | 観光ルート | `/sightseeingRoutes/${sightseeingRouteId}` |
 | SightseeingSpot | 観光スポット | `/sightseeingRoutes/${sightseeingRouteId}/sightseeingSpots/${sightseeingSpotId}` |
 | userRole | ユーザー権限 | `/userRoles/${mailAddress}` |
