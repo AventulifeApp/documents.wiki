@@ -130,6 +130,7 @@
 | description | string | 平安時代に戻れる気がします。 | - |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
+| categoryId | array | [1] | 将来的に複数持つ可能性が存在するためにArray |
 | openingHour | Map,nullable | ※1 | - |
 | photo | string,nullable | ※2 | - |
 | prefecture | string | 京都府 | - |
