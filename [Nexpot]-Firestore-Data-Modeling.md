@@ -131,8 +131,8 @@
 | avelageStayingTime | number | 10 | 分単位での保存 |
 | openingHour | Map,nullable | ※1 | - |
 | photo | string,nullable | ※2 | - |
-| prefecture | string | 京都府 | 将来的に複数持つ可能性が存在するためにArray |
-| municipality | string | 京都市西京区 | 将来的に複数持つ可能性が存在するためにArray |
+| prefecture | string | 京都府 | - |
+| municipality | string | 京都市西京区 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
