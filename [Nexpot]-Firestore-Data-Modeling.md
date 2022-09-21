@@ -125,6 +125,7 @@
 | --- | --- | --- | --- |
 | id | string | `5lTrCLIHYehE9qExXMTSKeVSQG72` | 自動発行させるドキュメントID |
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
+| storeId | string | `${storeId}` | - |
 | gmpPlaceId | string | GoogleMaps DetailAPIで利用するplace_id | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
@@ -155,6 +156,7 @@
 | --- | --- | --- | --- |
 | id | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | 自動発行させるドキュメントID |
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
+| storeId | string | `${storeId}` | - |
 | rentalCyclePlaceId | string | `${rentalCyclePlaceId}` | - |
 | name | string | ワクワク歴史巡りコース | - |
 | description | string | 歴史スポットを1時間で探索できるコースです。最後は美味しいご飯が食べることが出来ます。 | - |
