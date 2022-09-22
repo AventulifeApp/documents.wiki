@@ -125,7 +125,6 @@
 | --- | --- | --- | --- |
 | id | string | `5lTrCLIHYehE9qExXMTSKeVSQG72` | 自動発行させるドキュメントID |
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
-| storeId | string | `${storeId}` | - |
 | gmpPlaceId | string | GoogleMaps DetailAPIで利用するplace_id | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
