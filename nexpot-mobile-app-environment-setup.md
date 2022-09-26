@@ -47,7 +47,10 @@ https://zenn.dev/riscait/articles/separating-environments-in-flutter#firebase%E5
 
 <br>13.既存Scriptである「Copy Bundle Resources」より上に「Select GoogleService-Info.plist」を移動※1
 
-※1 移動しただけだと下記エラーが表示される場合があるため、添付※2のとおりに順番を変更したところ解消<br>ーーーーー
+※1 下記エラーが表示される場合がある
+
+・エラー1  
+添付※2のとおりに順番を変更したところ解消<br>ーーーーー
 Error (Xcode): Cycle inside Runner; building could produce unreliable results. This usually can be resolved by moving the shell script phase 'Select GoogleService-Info.plist' so that it runs before the build phase that depends on its
 outputs.
 <br>
@@ -65,6 +68,14 @@ Cycle details:
 ※2
 
 <img width="400" height="400" alt="スクリーンショット 2022-09-26 10 48 00" src="https://user-images.githubusercontent.com/78087395/192203125-d894302e-a8de-46f7-a517-b471fc837158.png">
+
+<br>
+<br>
+・エラー2<br>
+`Error (Xcode): Multiple commands produce '/Users/shogo/Documents/developer/aventulifeapp/nexpot-mobile-app/build/ios/Debug-iphonesimulator/Runner.app/GoogleService-info.plist'`
+
+<br>対応法：<br>
+https://zenn.dev/razokulover/articles/93ac8c9d7b4146
 
 <br>14.「Runner」 > 「TargetsのRunner」 > 「Build Settings」を選択し、表示されるタブを
 「All」と「Combined」にする
