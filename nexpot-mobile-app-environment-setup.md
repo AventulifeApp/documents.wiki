@@ -70,9 +70,13 @@ Cycle details:
 「All」と「Combined」にする
 
 15.「Assets Catalog Compiler - Options」のSettingn内の「Primary App Icon Set Name」の値を「`AppIcon-$(FLAVOR)`」に変更
+<br>
+<img width="500" alt="スクリーンショット 2022-09-26 11 03 25" src="https://user-images.githubusercontent.com/78087395/192205130-5595e518-4c25-45a2-9cf5-442a11e05e88.png">
 
+
+<br>
 16.iOSのエミュレータを立ち上げる(AndroidStudio、ターミナルなどを使用して)
-
+<br>
 17.下記コマンドにて、ビルドをし、各環境のアプリが立ち上がるかを確認  
 ・`flutter run --dart-define=FLAVOR=dev`  
 ・`flutter run --dart-define=FLAVOR=prod`
