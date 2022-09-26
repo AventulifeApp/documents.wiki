@@ -73,10 +73,11 @@ Cycle details:
 <br>
 <img width="500" alt="スクリーンショット 2022-09-26 11 03 25" src="https://user-images.githubusercontent.com/78087395/192205130-5595e518-4c25-45a2-9cf5-442a11e05e88.png">
 
-
 <br>
-16.iOSのエミュレータを立ち上げる(AndroidStudio、ターミナルなどを使用して)
+16.iOSのエミュレータを立ち上げる(AndroidStudio、ターミナルなどを使用して)  
 <br>
-17.下記コマンドにて、ビルドをし、各環境のアプリが立ち上がるかを確認  
-・`flutter run --dart-define=FLAVOR=dev`  
-・`flutter run --dart-define=FLAVOR=prod`
+<br>
+17.下記コマンドにて、ビルドをし、各環境のアプリが立ち上がるかを確認<br>
+・flutter run --dart-define=FLAVOR=dev
+<br>
+・flutter run --dart-define=FLAVOR=prod
