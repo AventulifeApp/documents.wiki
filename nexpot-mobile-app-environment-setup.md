@@ -23,7 +23,7 @@ aventulifeapp/nexpot-mobile-app/ios
 https://zenn.dev/riscait/articles/separating-environments-in-flutter#firebase%E5%AF%BE%E5%BF%9C-(ios)
 を参照しています
 
-7.「Runner」を選択 > 一番下の「+」を選択
+7.「Runner」を選択 > 一番下の「+」からAdd File to "Runner"...選択
 
 <img width="392" alt="スクリーンショット 2022-09-26 10 31 34" src="https://user-images.githubusercontent.com/78087395/192202179-efaf3954-fc11-408d-aad8-fb1a13157e37.png">
 
