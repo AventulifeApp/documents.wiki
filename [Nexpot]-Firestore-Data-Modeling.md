@@ -10,7 +10,7 @@
 | OriginalSightseeingSpot | オリジナル観光スポット | `/originalSightseeingSpots/${originalSightseeingSpotId}` |
 | SightseeingRoute | 観光ルート | `/sightseeingRoutes/${sightseeingRouteId}` |
 | SightseeingSpot | 観光スポット | `/sightseeingRoutes/${sightseeingRouteId}/sightseeingSpots/${sightseeingSpotId}` |
-| userRole | ユーザー権限 | `/userRoles/${mailAddress}` |
+| UserRole | ユーザー権限 | `/userRoles/${mailAddress}` |
 | User | アプリ利用ユーザー | `/users/${userId}` |
 | SightseeingRouteUsingOfHistory | 観光ルート利用履歴 | `/users/${userId}/sightseeingRouteUsingOfHistories/sightseeingRouteUsingOfHistoryId` |
 | SightseeingRouteUsingOfHistoryDetail | 観光ルート利用履歴詳細 | `/users/${userId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}/details/${detailId}` |
@@ -225,7 +225,7 @@
 | geohash | string | ttnfv2u | - |
 | geopoint | geopoint | [35.65803°N, 139.701636°E] | - |
 
-### 📒 userRole
+### 📒 UserRole
 
 ユーザーの権限情報
 
