@@ -11,7 +11,7 @@
 | SightseeingRoute | 観光ルート | `/sightseeingRoutes/${sightseeingRouteId}` |
 | SightseeingSpot | 観光スポット | `/sightseeingRoutes/${sightseeingRouteId}/sightseeingSpots/${sightseeingSpotId}` |
 | userRole | ユーザー権限 | `/userRoles/${mailAddress}` |
-| AppUser | アプリ利用ユーザー | `/appUsers/${appUserId}` |
+| User | アプリ利用ユーザー | `/users/${userId}` |
 | SightseeingRouteUsingOfHistory | 観光ルート利用履歴 | `/users/${userId}/sightseeingRouteUsingOfHistories/sightseeingRouteUsingOfHistoryId` |
 | SightseeingRouteUsingOfHistoryDetail | 観光ルート利用履歴詳細 | `/users/${userId}/sightseeingRouteUsingOfHistories/${sightseeingRouteUsingOfHistoryId}/details/${detailId}` |
 | LatestAppVersion | アプリ最新バージョン | `/latestAppVersion/v1` |
@@ -253,7 +253,7 @@
 #### Document path
 
 ```
-/appUsers/${appUserId}
+/users/${userId}
 ```
 
 #### Data field
