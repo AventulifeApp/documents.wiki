@@ -63,6 +63,7 @@
 | municipality | string | 横浜市中原区木月 | - |
 | block | string | 3-35-19 | - |
 | buildingName | string | ROOK 303 | - |
+| g | map | ※1 | - |
 | position | map | ※1 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
@@ -97,6 +98,7 @@
 | companyName | string | 吉野家 | - |
 | storeName | string | 西日暮里店 |  |
 | sightseeingRouteLimit | number | 5 | - |
+| g | map | ※1 | - |
 | position | map | ※1 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
@@ -128,6 +130,7 @@
 | gmpPlaceId | string | GoogleMaps DetailAPIで利用するplace_id | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
+| g | map | ※1 | - |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
 | categoryId | array | [1] | 将来的に複数持つ可能性が存在するためにArray |
@@ -305,7 +308,6 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| id | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 自動発行させるドキュメントID |
 | sightseeingRouteUsingOfHistoryId | string | ${sightseeingRouteUsingOfHistoryId} | - |
 | appUserId | string | ${appUserId} | - |
 | sightseeingRouteId | string | ${sightseeingRouteId} | - |
