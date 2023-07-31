@@ -181,6 +181,7 @@
 | spot4CategoryId | array,nullabke | [2] | - |
 | spot5Name | string,nullable | 伊達政宗グッズ販売所 | - |
 | spot5CategoryId | array,nullabke | [1] | - |
+| waypoints | map | ※1, ※2 | 各spotまたはレンタサイクル置場間の経由地 |
 | maxSightseeingSpotNumber | int | 5 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
@@ -191,6 +192,14 @@
 | CollectionName | Type | Example | Remarks |
 | --- | --- | --- | --- |
 | sightseeingSpots | SightseeingSpot | - | 観光スポット |
+
+※1 mapのkeyが0→レンタサイクル置場からspot1、{n}→spot{n}からspot{n+1}までor後続spotがない時はレンタサイクル置場までの間にある経由地を表している
+
+※2 各keyに対応するvalueの中身はmapを格納するarrayとする
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| position | geopoint | [35.65803°N, 139.701636°E] | 経由地の緯度経度 |
 
 ### 📒 SightseeingSpot
 
