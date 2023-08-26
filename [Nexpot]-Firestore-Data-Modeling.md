@@ -147,7 +147,7 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| defaultLang | string | ja | "ja" \| "en" \| "zh-cn" |
+| defaultLang | string | ja | "ja" \| "en" \| "zhCn" |
 | ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
 | en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
 | zhCn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
@@ -208,7 +208,7 @@
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
-| defaultLang | string | ja | "ja" \| "en" \| "zh-cn" |
+| defaultLang | string | ja | "ja" \| "en" \| "zhCn" |
 | ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
 | en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
 | zhCn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
