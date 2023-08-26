@@ -150,7 +150,7 @@
 | defaultLang | string | ja | "ja" \| "en" \| "zh-cn" |
 | ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
 | en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
-| zh-cn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
+| zhCn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
 
 ### 📒 SightseeingRoute
 
@@ -211,7 +211,7 @@
 | defaultLang | string | ja | "ja" \| "en" \| "zh-cn" |
 | ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
 | en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
-| zh-cn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
+| zhCn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
 
 ※3 mapのkeyが0→レンタサイクル置場からspot1、{n}→spot{n}からspot{n+1}までor後続spotがない時はレンタサイクル置場までの間にある経由地を表している
 
