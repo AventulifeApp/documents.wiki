@@ -130,6 +130,7 @@
 | gmpPlaceId | string | GoogleMaps DetailAPIで利用するplace_id | - |
 | name | string | 平等院鳳凰堂 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
+| descriptionI18n | map | ※3 | - |
 | g | map | ※1 | - |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
@@ -141,6 +142,15 @@
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
 | deletedAt | timestamp,nullable | null | - |
+
+※3
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| defaultLang | string | ja | "ja" \| "en" \| "zh-cn" |
+| ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
+| en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
+| zh-cn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
 
 ### 📒 SightseeingRoute
 
@@ -162,6 +172,7 @@
 | rentalCyclePlaceId | string | `${rentalCyclePlaceId}` | - |
 | name | string | ワクワク歴史巡りコース | - |
 | description | string | 歴史スポットを1時間で探索できるコースです。最後は美味しいご飯が食べることが出来ます。 | - |
+| descriptionI18n | map | ※2 | - |
 | targetUser | TargetUser | ※1 | - |
 |　　rentalCyclePlaceToSpot1Time | number | 20 | 分単位の保存 |
 | spot1To2Time | number | 40 | 分単位の保存 |
@@ -181,7 +192,7 @@
 | spot4CategoryId | array,nullabke | [2] | - |
 | spot5Name | string,nullable | 伊達政宗グッズ販売所 | - |
 | spot5CategoryId | array,nullabke | [1] | - |
-| waypoints | map | ※1, ※2 | 各spotまたはレンタサイクル置場間の経由地 |
+| waypoints | map | ※3, ※4 | 各spotまたはレンタサイクル置場間の経由地 |
 | maxSightseeingSpotNumber | int | 5 | - |
 | createdAt | timestamp | `2021-09-16T13:10:52+09:00` | - |
 | updatedAt | timestamp,nullable | `2021-09-16T13:10:52+09:00` | - |
@@ -193,9 +204,18 @@
 | --- | --- | --- | --- |
 | sightseeingSpots | SightseeingSpot | - | 観光スポット |
 
-※1 mapのkeyが0→レンタサイクル置場からspot1、{n}→spot{n}からspot{n+1}までor後続spotがない時はレンタサイクル置場までの間にある経由地を表している
+※2
 
-※2 各keyに対応するvalueの中身はmapを格納するarrayとする
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| defaultLang | string | ja | "ja" \| "en" \| "zh-cn" |
+| ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
+| en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
+| zh-cn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
+
+※3 mapのkeyが0→レンタサイクル置場からspot1、{n}→spot{n}からspot{n+1}までor後続spotがない時はレンタサイクル置場までの間にある経由地を表している
+
+※4 各keyに対応するvalueの中身はmapを格納するarrayとする
 
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
