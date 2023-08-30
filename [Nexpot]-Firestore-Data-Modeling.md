@@ -129,6 +129,7 @@
 | uid | string | k1Dk7OpWv2QTpogiQKKZHCdgcsX2 | 登録する管理画面ユーザーのUID |
 | gmpPlaceId | string | GoogleMaps DetailAPIで利用するplace_id | - |
 | name | string | 平等院鳳凰堂 | - |
+| nameI18n | map | ※3 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
 | descriptionI18n | map | ※3 | - |
 | g | map | ※1 | - |
@@ -148,9 +149,9 @@
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
 | defaultLang | string | ja | "ja" \| "en" \| "zhCn" |
-| ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
-| en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
-| zhCn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
+| ja | string | 福岡で有名な観光地です。 | value（日本語） |
+| en | string | It is a famous tourist attraction in Fukuoka. | value（英語） |
+| zhCn | string | 它是福冈有名的旅游胜地。 | value（簡体字） |
 
 ### 📒 SightseeingRoute
 
@@ -171,6 +172,7 @@
 | storeId | string | `${storeId}` | - |
 | rentalCyclePlaceId | string | `${rentalCyclePlaceId}` | - |
 | name | string | ワクワク歴史巡りコース | - |
+| nameI18n | map | ※2 | - |
 | description | string | 歴史スポットを1時間で探索できるコースです。最後は美味しいご飯が食べることが出来ます。 | - |
 | descriptionI18n | map | ※2 | - |
 | targetUser | TargetUser | ※1 | - |
@@ -209,9 +211,9 @@
 | Name | Type | Example | Remarks |
 | --- | --- | --- | --- |
 | defaultLang | string | ja | "ja" \| "en" \| "zhCn" |
-| ja | string | 福岡で有名な観光地です。 | 日本語の説明 |
-| en | string | It is a famous tourist attraction in Fukuoka. | 英語の説明 |
-| zhCn | string | 它是福冈有名的旅游胜地。 | 簡体字の説明 |
+| ja | string | 福岡で有名な観光地です。 | value（日本語） |
+| en | string | It is a famous tourist attraction in Fukuoka. | value（英語） |
+| zhCn | string | 它是福冈有名的旅游胜地。 | value（簡体字） |
 
 ※3 mapのkeyが0→レンタサイクル置場からspot1、{n}→spot{n}からspot{n+1}までor後続spotがない時はレンタサイクル置場までの間にある経由地を表している
 
@@ -240,7 +242,9 @@
 | originalSightseeingSpotId | string | 5lTrCLIHYehE9qExXMTSKeVSQG72 | オリジナル観光スポットID |
 | sightseeingRouteId | string | `${sightseeingRouteId}` | - |
 | name | string | 平等院鳳凰堂 | - |
+| nameI18n | map | ※2 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
+| descriptionI18n | map | ※2 | - |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
 | openingHour | Map,nullable | ※1 | - |
@@ -256,6 +260,15 @@
 | --- | --- | --- | --- |
 | geohash | string | ttnfv2u | - |
 | geopoint | geopoint | [35.65803°N, 139.701636°E] | - |
+
+※2
+
+| Name | Type | Example | Remarks |
+| --- | --- | --- | --- |
+| defaultLang | string | ja | "ja" \| "en" \| "zhCn" |
+| ja | string | 福岡で有名な観光地です。 | value（日本語） |
+| en | string | It is a famous tourist attraction in Fukuoka. | value（英語） |
+| zhCn | string | 它是福冈有名的旅游胜地。 | value（簡体字） |
 
 ### 📒 UserRole
 
