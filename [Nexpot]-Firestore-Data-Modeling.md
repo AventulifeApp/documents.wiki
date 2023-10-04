@@ -245,7 +245,7 @@
 | nameI18n | map | ※2 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
 | descriptionI18n | map | ※2 | - |
-| readingAreaRadius | number | 100 | 自動音声読み上げを開始する基準となるpositionからの距離（単位：メートル） |
+| readingAreaRadius | number,nullable | 100 | 自動音声読み上げを開始する基準となるpositionからの距離（単位：メートル）、nullは読み上げ無効 |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
 | openingHour | Map,nullable | ※1 | - |
