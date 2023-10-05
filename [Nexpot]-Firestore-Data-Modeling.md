@@ -132,6 +132,7 @@
 | nameI18n | map | ※3 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
 | descriptionI18n | map | ※3 | - |
+| shortDescriptionI18n | map,nullable | ※3 | 自動音声読み上げ時に使用する簡易説明文 |
 | g | map | ※1 | - |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
@@ -245,6 +246,8 @@
 | nameI18n | map | ※2 | - |
 | description | string | 平安時代に戻れる気がします。 | - |
 | descriptionI18n | map | ※2 | - |
+| shortDescriptionI18n | map,nullable | ※3 | 自動音声読み上げ時に使用する簡易説明文 |
+| useOriginalDescription | boolean | true | オリジナル観光スポットの説明文・簡易説明文を使用するかどうか |
 | readingAreaRadius | number,nullable | 100 | 自動音声読み上げを開始する基準となるpositionからの距離（単位：メートル）、nullは読み上げ無効 |
 | position | map | ※1 | - |
 | avelageStayingTime | number | 10 | 分単位での保存 |
